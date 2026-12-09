@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Rohuu03/LeeteCode-solution-/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/Rohuu03/LeeteCode-solution-/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0042-trapping-rain-water](https://github.com/Rohuu03/LeeteCode-solution-/tree/master/0042-trapping-rain-water) |
+| [0046-permutations](https://github.com/Rohuu03/LeeteCode-solution-/tree/master/0046-permutations) |
 | [0055-jump-game](https://github.com/Rohuu03/LeeteCode-solution-/tree/master/0055-jump-game) |
 | [0074-search-a-2d-matrix](https://github.com/Rohuu03/LeeteCode-solution-/tree/master/0074-search-a-2d-matrix) |
 | [0075-sort-colors](https://github.com/Rohuu03/LeeteCode-solution-/tree/master/0075-sort-colors) |
@@ -578,6 +579,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/Rohuu03/LeeteCode-solution-/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0022-generate-parentheses](https://github.com/Rohuu03/LeeteCode-solution-/tree/master/0022-generate-parentheses) |
+| [0046-permutations](https://github.com/Rohuu03/LeeteCode-solution-/tree/master/0046-permutations) |
 | [0131-palindrome-partitioning](https://github.com/Rohuu03/LeeteCode-solution-/tree/master/0131-palindrome-partitioning) |
 ## Linked List
 |  |
