@@ -607,9 +607,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 |  |
 | ------- |
+| [0386-lexicographical-numbers](https://github.com/Rohuu03/LeeteCode-solution-/tree/master/0386-lexicographical-numbers) |
 | [0733-flood-fill](https://github.com/Rohuu03/LeeteCode-solution-/tree/master/0733-flood-fill) |
 ## Breadth-First Search
 |  |
 | ------- |
 | [0733-flood-fill](https://github.com/Rohuu03/LeeteCode-solution-/tree/master/0733-flood-fill) |
+## Trie
+|  |
+| ------- |
+| [0386-lexicographical-numbers](https://github.com/Rohuu03/LeeteCode-solution-/tree/master/0386-lexicographical-numbers) |
 <!---LeetCode Topics End-->
