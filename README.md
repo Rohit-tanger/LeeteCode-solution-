@@ -35,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Rohuu03/LeeteCode-solution-/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0456-132-pattern](https://github.com/Rohuu03/LeeteCode-solution-/tree/master/0456-132-pattern) |
 | [0485-max-consecutive-ones](https://github.com/Rohuu03/LeeteCode-solution-/tree/master/0485-max-consecutive-ones) |
+| [0494-target-sum](https://github.com/Rohuu03/LeeteCode-solution-/tree/master/0494-target-sum) |
 | [0496-next-greater-element-i](https://github.com/Rohuu03/LeeteCode-solution-/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/Rohuu03/LeeteCode-solution-/tree/master/0503-next-greater-element-ii) |
 | [0523-continuous-subarray-sum](https://github.com/Rohuu03/LeeteCode-solution-/tree/master/0523-continuous-subarray-sum) |
@@ -152,6 +153,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0131-palindrome-partitioning](https://github.com/Rohuu03/LeeteCode-solution-/tree/master/0131-palindrome-partitioning) |
 | [0152-maximum-product-subarray](https://github.com/Rohuu03/LeeteCode-solution-/tree/master/0152-maximum-product-subarray) |
 | [0410-split-array-largest-sum](https://github.com/Rohuu03/LeeteCode-solution-/tree/master/0410-split-array-largest-sum) |
+| [0494-target-sum](https://github.com/Rohuu03/LeeteCode-solution-/tree/master/0494-target-sum) |
 | [0647-palindromic-substrings](https://github.com/Rohuu03/LeeteCode-solution-/tree/master/0647-palindromic-substrings) |
 | [0678-valid-parenthesis-string](https://github.com/Rohuu03/LeeteCode-solution-/tree/master/0678-valid-parenthesis-string) |
 | [0877-stone-game](https://github.com/Rohuu03/LeeteCode-solution-/tree/master/0877-stone-game) |
@@ -587,6 +589,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0022-generate-parentheses](https://github.com/Rohuu03/LeeteCode-solution-/tree/master/0022-generate-parentheses) |
 | [0046-permutations](https://github.com/Rohuu03/LeeteCode-solution-/tree/master/0046-permutations) |
 | [0131-palindrome-partitioning](https://github.com/Rohuu03/LeeteCode-solution-/tree/master/0131-palindrome-partitioning) |
+| [0494-target-sum](https://github.com/Rohuu03/LeeteCode-solution-/tree/master/0494-target-sum) |
 ## Linked List
 |  |
 | ------- |
@@ -625,4 +628,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0386-lexicographical-numbers](https://github.com/Rohuu03/LeeteCode-solution-/tree/master/0386-lexicographical-numbers) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0494-target-sum](https://github.com/Rohuu03/LeeteCode-solution-/tree/master/0494-target-sum) |
+## 0-1 Knapsack
+|  |
+| ------- |
+| [0494-target-sum](https://github.com/Rohuu03/LeeteCode-solution-/tree/master/0494-target-sum) |
 <!---LeetCode Topics End-->
