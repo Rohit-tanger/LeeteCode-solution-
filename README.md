@@ -628,11 +628,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 |  |
 | ------- |
+| [0104-maximum-depth-of-binary-tree](https://github.com/Rohuu03/LeeteCode-solution-/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0386-lexicographical-numbers](https://github.com/Rohuu03/LeeteCode-solution-/tree/master/0386-lexicographical-numbers) |
 | [0733-flood-fill](https://github.com/Rohuu03/LeeteCode-solution-/tree/master/0733-flood-fill) |
 ## Breadth-First Search
 |  |
 | ------- |
+| [0104-maximum-depth-of-binary-tree](https://github.com/Rohuu03/LeeteCode-solution-/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0733-flood-fill](https://github.com/Rohuu03/LeeteCode-solution-/tree/master/0733-flood-fill) |
 ## Trie
 |  |
@@ -646,4 +648,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0494-target-sum](https://github.com/Rohuu03/LeeteCode-solution-/tree/master/0494-target-sum) |
+## Tree
+|  |
+| ------- |
+| [0104-maximum-depth-of-binary-tree](https://github.com/Rohuu03/LeeteCode-solution-/tree/master/0104-maximum-depth-of-binary-tree) |
+## Binary Tree
+|  |
+| ------- |
+| [0104-maximum-depth-of-binary-tree](https://github.com/Rohuu03/LeeteCode-solution-/tree/master/0104-maximum-depth-of-binary-tree) |
 <!---LeetCode Topics End-->
