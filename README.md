@@ -128,6 +128,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0678-valid-parenthesis-string](https://github.com/Rohuu03/LeeteCode-solution-/tree/master/0678-valid-parenthesis-string) |
 | [0680-valid-palindrome-ii](https://github.com/Rohuu03/LeeteCode-solution-/tree/master/0680-valid-palindrome-ii) |
 | [0763-partition-labels](https://github.com/Rohuu03/LeeteCode-solution-/tree/master/0763-partition-labels) |
+| [0784-letter-case-permutation](https://github.com/Rohuu03/LeeteCode-solution-/tree/master/0784-letter-case-permutation) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Rohuu03/LeeteCode-solution-/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [0925-long-pressed-name](https://github.com/Rohuu03/LeeteCode-solution-/tree/master/0925-long-pressed-name) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/Rohuu03/LeeteCode-solution-/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
@@ -456,6 +457,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0078-subsets](https://github.com/Rohuu03/LeeteCode-solution-/tree/master/0078-subsets) |
 | [0287-find-the-duplicate-number](https://github.com/Rohuu03/LeeteCode-solution-/tree/master/0287-find-the-duplicate-number) |
 | [0342-power-of-four](https://github.com/Rohuu03/LeeteCode-solution-/tree/master/0342-power-of-four) |
+| [0784-letter-case-permutation](https://github.com/Rohuu03/LeeteCode-solution-/tree/master/0784-letter-case-permutation) |
 | [1486-xor-operation-in-an-array](https://github.com/Rohuu03/LeeteCode-solution-/tree/master/1486-xor-operation-in-an-array) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/Rohuu03/LeeteCode-solution-/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [3513-number-of-unique-xor-triplets-i](https://github.com/Rohuu03/LeeteCode-solution-/tree/master/3513-number-of-unique-xor-triplets-i) |
@@ -596,6 +598,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0078-subsets](https://github.com/Rohuu03/LeeteCode-solution-/tree/master/0078-subsets) |
 | [0131-palindrome-partitioning](https://github.com/Rohuu03/LeeteCode-solution-/tree/master/0131-palindrome-partitioning) |
 | [0494-target-sum](https://github.com/Rohuu03/LeeteCode-solution-/tree/master/0494-target-sum) |
+| [0784-letter-case-permutation](https://github.com/Rohuu03/LeeteCode-solution-/tree/master/0784-letter-case-permutation) |
 ## Linked List
 |  |
 | ------- |
