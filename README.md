@@ -631,6 +631,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0104-maximum-depth-of-binary-tree](https://github.com/Rohuu03/LeeteCode-solution-/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/Rohuu03/LeeteCode-solution-/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0386-lexicographical-numbers](https://github.com/Rohuu03/LeeteCode-solution-/tree/master/0386-lexicographical-numbers) |
+| [0543-diameter-of-binary-tree](https://github.com/Rohuu03/LeeteCode-solution-/tree/master/0543-diameter-of-binary-tree) |
 | [0733-flood-fill](https://github.com/Rohuu03/LeeteCode-solution-/tree/master/0733-flood-fill) |
 ## Breadth-First Search
 |  |
@@ -655,9 +656,15 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0104-maximum-depth-of-binary-tree](https://github.com/Rohuu03/LeeteCode-solution-/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/Rohuu03/LeeteCode-solution-/tree/master/0111-minimum-depth-of-binary-tree) |
+| [0543-diameter-of-binary-tree](https://github.com/Rohuu03/LeeteCode-solution-/tree/master/0543-diameter-of-binary-tree) |
 ## Binary Tree
 |  |
 | ------- |
 | [0104-maximum-depth-of-binary-tree](https://github.com/Rohuu03/LeeteCode-solution-/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/Rohuu03/LeeteCode-solution-/tree/master/0111-minimum-depth-of-binary-tree) |
+| [0543-diameter-of-binary-tree](https://github.com/Rohuu03/LeeteCode-solution-/tree/master/0543-diameter-of-binary-tree) |
+## DP on Trees
+|  |
+| ------- |
+| [0543-diameter-of-binary-tree](https://github.com/Rohuu03/LeeteCode-solution-/tree/master/0543-diameter-of-binary-tree) |
 <!---LeetCode Topics End-->
