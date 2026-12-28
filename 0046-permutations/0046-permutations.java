@@ -1,32 +1,31 @@
 class Solution {
     public List<List<Integer>> permute(int[] nums) {
         List<List<Integer>> result = new ArrayList<>();
-        List<Integer> ques = new ArrayList<>();
-        for (int num : nums) {
-            ques.add(num);
-        }
-        per(ques, new ArrayList<>(), result);
+        List<Integer> cp = new ArrayList<>(); // cureent permutation
+        boolean visited[] = new boolean[nums.length];
+
+        per(nums,result,cp,visited);
         return result;
     }
+    public static void per(int nums[] , List<List<Integer>> result ,List<Integer> cp, boolean visited[]){
 
-    public static void per(List<Integer> ques, List<Integer> ans, List<List<Integer>> result) {
-        if (ques.size() == 0) {
-            result.add(new ArrayList<>(ans));
+        // base case socho
+        if(cp.size()==nums.length){
+            result.add( new ArrayList<>(cp));
             return;
         }
+        
+         for(int i=0;i<nums.length;i++){
 
-        for (int i = 0; i < ques.size(); i++) {
-            int val = ques.get(i);
+            if(visited[i]==true) continue;
 
-            // Build remaining list without element at index i (like s1 + s2)
-            List<Integer> rem = new ArrayList<>(ques);
-            rem.remove(i);
+              cp.add(nums[i]); // ans ko add kro
+            visited[i]= true;
 
-            // Build next answer list (like ans + ch)
-            List<Integer> nextAns = new ArrayList<>(ans);
-            nextAns.add(val);
+                 per(nums,result,cp,visited); // explore
 
-            per(rem, nextAns, result);
-        }
+                 cp.remove(cp.size()-1); // backtrack
+                 visited[i]= false;
+         }
     }
 }
