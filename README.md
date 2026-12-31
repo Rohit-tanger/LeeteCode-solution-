@@ -512,6 +512,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0182-duplicate-emails](https://github.com/Rohuu03/LeeteCode-solution-/tree/master/0182-duplicate-emails) |
 | [0183-customers-who-never-order](https://github.com/Rohuu03/LeeteCode-solution-/tree/master/0183-customers-who-never-order) |
 | [0620-not-boring-movies](https://github.com/Rohuu03/LeeteCode-solution-/tree/master/0620-not-boring-movies) |
+| [1965-employees-with-missing-information](https://github.com/Rohuu03/LeeteCode-solution-/tree/master/1965-employees-with-missing-information) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
